@@ -1,0 +1,6 @@
+original_name,detected_type,category,size_bytes,created,modified,destination
+file_example_WAV_2MG.wav,.wav,AUDIO,2104474,2026-09-14 18:55:32,2026-09-14 18:53:29,/home/remnux/analysis/mixedfiles/zip1/AUDIO/file_example_WAV_2MG.wav
+file_example_GIF_500kB.gif,.gif,IMAGES,510619,2026-08-26 15:53:21,2026-08-26 15:53:21,/home/remnux/analysis/mixedfiles/zip1/IMAGES/file_example_GIF_500kB.gif
+file_example_JPG_2500kB.jpg,.jpg,IMAGES,2504642,2026-08-26 15:52:10,2026-08-26 15:52:10,/home/remnux/analysis/mixedfiles/zip1/IMAGES/file_example_JPG_2500kB.jpg
+file-sample_100kB.doc,.doc,DOCUMENTS,100352,2026-09-14 18:58:14,2026-09-14 18:58:00,/home/remnux/analysis/mixedfiles/zip1/DOCUMENTS/file-sample_100kB.doc
+file_example_JPG_1MB.jpg,.jpg,IMAGES,1042592,2026-08-26 15:51:54,2026-08-26 15:51:54,/home/remnux/analysis/mixedfiles/zip1/IMAGES/file_example_JPG_1MB.jpg
