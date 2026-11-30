@@ -49,11 +49,6 @@ setsid tmux new -s scan
 
 Run them one after another, never in parallel.
 
-**1. Clean test folder (~1 to 2 min)**
-```bash
-time bash ~/scan3.sh ~/mixedfiles-scantest 2>&1 | tee ~/scan_test.out
-```
-
 **2. virus0, 152 MB (~5 to 15 min)**
 ```bash
 { time RUN_SC0PE=0 bash ~/scan3.sh ~/analysis/mixedfiles/virus0 ; } 2>&1 | tee ~/scan_virus0.out
