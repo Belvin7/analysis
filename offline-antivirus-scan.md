@@ -56,23 +56,23 @@ time bash ~/scan3.sh ~/mixedfiles-scantest 2>&1 | tee ~/scan_test.out
 
 **2. virus0, 152 MB (~5 to 15 min)**
 ```bash
-time bash ~/scan3.sh ~/analysis/mixedfiles/virus0 2>&1 | tee ~/scan_virus0.out
+{ time RUN_SC0PE=0 bash ~/scan3.sh ~/analysis/mixedfiles/virus0 ; } 2>&1 | tee ~/scan_virus0.out
 ```
 Check this before the big runs. It should show real ClamAV and YARA hits.
 
 **3. virus1, 17 GB (~2 to 5 h; +1 to 3 h with Qu1cksc0pe)**
 ```bash
-time RUN_SC0PE=0 bash ~/scan3.sh ~/analysis/mixedfiles/virus1 2>&1 | tee ~/scan_virus1.out
+{ time RUN_SC0PE=0 bash ~/scan3.sh ~/analysis/mixedfiles/virus1 ; } 2>&1 | tee ~/scan_virus1.out
 ```
 
 **4. virus2, 17 GB (same)**
 ```bash
-time RUN_SC0PE=0 bash ~/scan3.sh ~/analysis/mixedfiles/virus2 2>&1 | tee ~/scan_virus2.out
+{ time RUN_SC0PE=0 bash ~/scan3.sh ~/analysis/mixedfiles/virus2 ; } 2>&1 | tee ~/scan_virus2.out
 ```
 
 **5. virus3, 17 GB (same)**
 ```bash
-time RUN_SC0PE=0 bash ~/scan3.sh ~/analysis/mixedfiles/virus3 2>&1 | tee ~/scan_virus3.out
+{ time RUN_SC0PE=0 bash ~/scan3.sh ~/analysis/mixedfiles/virus1 ; } 2>&1 | tee ~/scan_virus1.out
 ```
 
 Total for the three big runs: roughly 6 to 15 h, or 10 to 25 h with Qu1cksc0pe.
